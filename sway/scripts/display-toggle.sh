@@ -47,7 +47,7 @@ for o in json.load(sys.stdin):
 
 set_normal() {
   swaymsg -- output eDP-1 enable mode 1920x1080@60Hz position 960 2160 >/dev/null 2>&1
-  swaymsg -- output HDMI-A-1 mode 1920x1080@120Hz position -1080 0 transform 270 >/dev/null 2>&1
+  swaymsg -- output HDMI-A-1 mode 2560x1440@144.006Hz position -1440 0 transform 270 >/dev/null 2>&1
   local dp; dp=$(dell_name)
   [ -n "$dp" ] && swaymsg -- output "$dp" mode 2560x1440@59.95Hz position 0 0 >/dev/null 2>&1
   banner "Normal display: all screens on"
@@ -58,7 +58,7 @@ set_reading() {
   for i in 1 2 3 4 5; do
     swaymsg -- output eDP-1 disable >/dev/null 2>&1
     sleep 0.5
-    swaymsg -- output HDMI-A-1 mode 2560x1440@59.951Hz position -1440 0 transform 270 >/dev/null 2>&1
+    swaymsg -- output HDMI-A-1 mode 2560x1440@144.006Hz position -1440 0 transform 270 >/dev/null 2>&1
     acer_at_native && break
   done
   local dp; dp=$(dell_name)
