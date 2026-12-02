@@ -49,6 +49,7 @@ bindsym $mod+Shift+e exit
 bindsym $mod+Shift+m exec signal-desktop
 bindsym $mod+Shift+d exec discord
 bindsym $mod+Shift+t exec telegram
+bindsym $mod+g exec grokbot 
 bindsym $mod+Shift+c reload
 bindsym $mod+Shift+r exec /home/socratech/Operand/sway/scripts/display-toggle.sh
 
